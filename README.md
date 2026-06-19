@@ -167,3 +167,10 @@ API → http://localhost/api (proxied by Nginx)
 - Dining: 
 - Catering: 
 - Address: Majestique Memories, Mohammadwadi, Pune – 411060
+
+
+<img width="1366" height="630" alt="image" src="https://github.com/user-attachments/assets/2ab0923c-162a-43dd-8e52-fad512b1889d" />
+<img width="1311" height="567" alt="image" src="https://github.com/user-attachments/assets/68b7a399-3236-45e8-b0f7-87e80858cd16" />
+<img width="1356" height="440" alt="image" src="https://github.com/user-attachments/assets/a7f1c63a-6711-48d4-b96e-49d55c6d85e1" />
+<img width="1087" height="313" alt="image" src="https://github.com/user-attachments/assets/cc0b3bf1-b253-4833-8468-e7d9769c7749" />
+<img width="1330" height="547" alt="image" src="https://github.com/user-attachments/assets/27cc064b-9d03-4225-8595-68574bad2b26" />
