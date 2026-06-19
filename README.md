@@ -164,6 +164,6 @@ API → http://localhost/api (proxied by Nginx)
 
 ## 📞 Restaurant Contact
 
-- Dining: 91580 32002 | 91580 42002
-- Catering: 91588 22002 | 99219 98586 | 87933 76889
+- Dining: 
+- Catering: 
 - Address: Majestique Memories, Mohammadwadi, Pune – 411060
