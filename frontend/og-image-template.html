@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    width: 1200px; height: 630px;
+    background: #0A0A0A;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: Georgia, serif;
+    overflow: hidden;
+  }
+  .bg {
+    position: absolute;
+    inset: 0;
+    background: radial-gradient(ellipse at 60% 40%, rgba(212,160,23,0.18) 0%, transparent 60%);
+  }
+  .content { position: relative; text-align: center; }
+  .logo { font-size: 7rem; color: #D4A017; line-height: 1; margin-bottom: 0.3rem; }
+  .sub { font-size: 1.1rem; letter-spacing: 6px; text-transform: uppercase; color: #888; margin-bottom: 2rem; }
+  .tagline { font-size: 2.2rem; color: #FAFAFA; font-weight: 400; margin-bottom: 1rem; }
+  .badges { display: flex; gap: 1rem; justify-content: center; }
+  .badge { background: rgba(212,160,23,0.15); border: 1px solid rgba(212,160,23,0.4); color: #F0C040; padding: 0.4rem 1.2rem; border-radius: 999px; font-size: 0.95rem; font-family: sans-serif; }
+  .addr { position: absolute; bottom: 2rem; left: 0; right: 0; text-align: center; font-family: sans-serif; font-size: 0.85rem; color: #555; }
+</style>
+</head>
+<body>
+  <div class="bg"></div>
+  <div class="content">
+    <div class="logo">Pötli</div>
+    <div class="sub">full of foods</div>
+    <div class="tagline">Unlimited Vegetarian Buffet · Pune</div>
+    <div class="badges">
+      <span class="badge">51+ Dishes</span>
+      <span class="badge">₹379/person</span>
+      <span class="badge">🟢 Jain Food</span>
+    </div>
+  </div>
+  <div class="addr">Majestique Memories, Mohammadwadi, Pune – 411060 &nbsp;|&nbsp; 91580 32002</div>
+</body>
+</html>
+<!-- 
+  TO CREATE YOUR OG IMAGE:
+  1. Open this file in Chrome
+  2. Open DevTools → set device width to 1200px, height 630px
+  3. Take a screenshot → save as og-image.jpg in this folder
+  4. OR use a tool like screenshotone.com to screenshot this page
+-->

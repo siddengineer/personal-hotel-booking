@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pötli – Full of Foods | Vegetarian Buffet & Catering Pune</title>
+    <!-- Open Graph -->
+  <meta property="og:type"        content="website" />
+  <meta property="og:site_name"   content="Pötli – Full of Foods" />
+  <meta property="og:title"       content="Pötli – Full of Foods | Vegetarian Buffet & Catering Pune" />
+  <meta property="og:description" content="Premium vegetarian restaurant in Pune. Unlimited buffet with 51+ dishes at ₹379. Jain food available. Outdoor catering from ₹249/plate." />
+  <meta property="og:url"         content="https://yourdomain.com/" />
+  <meta property="og:image"       content="https://yourdomain.com/og-image.jpg" />
+  <meta property="og:locale"      content="en_IN" />
+  <!-- Twitter Card -->
+  <meta name="twitter:card"        content="summary_large_image" />
+  <meta name="twitter:title"       content="Pötli – Full of Foods | Vegetarian Buffet & Catering Pune" />
+  <meta name="twitter:description" content="Premium vegetarian restaurant in Pune. Unlimited buffet with 51+ dishes at ₹379. Jain food available. Outdoor catering from ₹249/plate." />
+  <meta name="twitter:image"       content="https://yourdomain.com/og-image.jpg" />
+  <!-- Canonical -->
+  <link rel="canonical" href="https://yourdomain.com/" />
+  <!-- Schema.org -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Restaurant",
+    "name": "Pötli – Full of Foods",
+    "description": "Premium 100% vegetarian restaurant with unlimited buffet and outdoor catering. Jain food available.",
+    "url": "https://yourdomain.com",
+    "telephone": ["+919158032002", "+919158042002"],
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Majestique Memories, Tarawade Vasti",
+      "addressLocality": "Mohammadwadi",
+      "addressRegion": "Pune",
+      "postalCode": "411060",
+      "addressCountry": "IN"
+    },
+    "servesCuisine": ["Indian Vegetarian", "Chinese", "Jain"],
+    "priceRange": "₹₹",
+    "hasMenu": "https://yourdomain.com/menu.html",
+    "openingHours": "Mo-Su 11:00-23:00"
+  }
+  </script>
+  <meta name="description" content="Premium vegetarian buffet restaurant in Pune. 51+ items, Jain food available, outdoor catering, meal boxes and event catering starting ₹249/plate." />
+  <link rel="stylesheet" href="css/style.css" />
+  <style>
+    /* ── Home-specific ── */
+    .stats-bar {
+      display: grid;
+      grid-template-columns: repeat(4,1fr);
+      gap: 1px;
+      background: var(--border);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      overflow: hidden;
+      margin: 80px 5% 0;
+    }
+    .stat-item {
+      background: var(--dark2);
+      padding: 2rem;
+      text-align: center;
+    }
+    .stat-num {
+      font-family: 'Playfair Display', serif;
+      font-size: 2.4rem;
+      font-weight: 700;
+      color: var(--gold);
+    }
+    .stat-label { font-size: 0.8rem; color: var(--muted); margin-top: 0.3rem; letter-spacing: 1px; }
+
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1.5rem;
+      margin-top: 3rem;
+    }
+    .service-card {
+      background: var(--dark2);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 2rem;
+      transition: border-color 0.2s, transform 0.2s;
+    }
+    .service-card:hover { border-color: var(--gold); transform: translateY(-4px); }
+    .service-icon { font-size: 2rem; margin-bottom: 1rem; }
+    .service-card h3 {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.25rem;
+      margin-bottom: 0.6rem;
+    }
+    .service-card p { color: var(--muted); font-size: 0.88rem; line-height: 1.7; }
+    .service-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.3rem;
+      color: var(--gold);
+      font-size: 0.82rem;
+      font-weight: 600;
+      margin-top: 1rem;
+      transition: gap 0.2s;
+    }
+    .service-link:hover { gap: 0.6rem; }
+
+    .highlight-strip {
+      background: linear-gradient(90deg, rgba(212,160,23,0.15) 0%, rgba(212,160,23,0.05) 100%);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 2rem 3rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 2rem;
+      flex-wrap: wrap;
+      margin-top: 5rem;
+    }
+    .highlight-strip h2 {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.6rem;
+    }
+    .highlight-strip h2 span { color: var(--gold); }
+
+    .menu-preview {
+      display: grid;
+      grid-template-columns: repeat(4,1fr);
+      gap: 1rem;
+      margin-top: 2.5rem;
+    }
+    .menu-cat {
+      background: var(--dark2);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 1.5rem;
+      text-align: center;
+      cursor: pointer;
+      transition: all 0.2s;
+      text-decoration: none;
+      color: inherit;
+      display: block;
+    }
+    .menu-cat:hover { border-color: var(--gold); background: var(--dark3); }
+    .menu-cat-emoji { font-size: 1.8rem; margin-bottom: 0.5rem; }
+    .menu-cat h4 { font-size: 0.95rem; font-weight: 600; margin-bottom: 0.3rem; }
+    .menu-cat p { font-size: 0.75rem; color: var(--muted); }
+
+    .testimonials {
+      display: grid;
+      grid-template-columns: repeat(3,1fr);
+      gap: 1.5rem;
+      margin-top: 2.5rem;
+    }
+    .testimonial {
+      background: var(--dark2);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 1.8rem;
+    }
+    .stars { color: var(--gold); font-size: 0.9rem; margin-bottom: 0.8rem; }
+    .testimonial p { color: var(--muted); font-size: 0.88rem; line-height: 1.7; margin-bottom: 1rem; font-style: italic; }
+    .reviewer { font-size: 0.8rem; font-weight: 600; color: var(--white); }
+    .reviewer-role { font-size: 0.75rem; color: var(--muted); }
+  </style>
+</head>
+<body>
+
+<div id="nav-placeholder"></div>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-content">
+    <p class="hero-eyebrow">Pune's Finest Vegetarian Experience</p>
+    <h1 class="hero-title">Full of <span class="accent">Foods,</span><br>Full of Joy</h1>
+    <p class="hero-sub">51+ items in our unlimited buffet. Jain food available. Outdoor catering for every celebration starting at ₹249/plate.</p>
+    <div class="hero-badges">
+      <span class="badge">🟢 Jain Food Available</span>
+      <span class="badge">🍽️ 51+ Buffet Items</span>
+      <span class="badge">🎉 Event Catering</span>
+      <span class="badge">📦 Meal Boxes</span>
+    </div>
+    <div class="btn-group">
+      <a href="book.html" class="btn btn-primary">Book a Table</a>
+      <a href="menu.html" class="btn btn-outline">Explore Menu</a>
+    </div>
+  </div>
+</section>
+
+<!-- STATS -->
+<div class="stats-bar reveal">
+  <div class="stat-item">
+    <div class="stat-num" data-target="51" data-suffix="+">51+</div>
+    <div class="stat-label">Buffet Items</div>
+  </div>
+  <div class="stat-item">
+    <div class="stat-num" data-prefix="₹" data-target="379">₹379</div>
+    <div class="stat-label">Buffet Per Person</div>
+  </div>
+  <div class="stat-item">
+    <div class="stat-num" data-prefix="₹" data-target="249">₹249</div>
+    <div class="stat-label">Catering Per Plate</div>
+  </div>
+  <div class="stat-item">
+    <div class="stat-num" data-target="100" data-suffix="%">100%</div>
+    <div class="stat-label">Pure Vegetarian</div>
+  </div>
+</div>
+
+<!-- SERVICES -->
+<section class="section">
+  <div class="reveal">
+    <p class="section-label">What We Offer</p>
+    <h2 class="section-title">Every Occasion, Covered</h2>
+    <div class="divider"></div>
+    <p class="section-sub">From intimate meals to grand celebrations, Pötli brings the flavour.</p>
+  </div>
+  <div class="services-grid reveal">
+    <div class="service-card">
+      <div class="service-icon">🍛</div>
+      <h3>Unlimited Buffet</h3>
+      <p>Enjoy 51+ fresh dishes daily in our beautifully designed dining hall. South Indian, North Indian, Chinese, and more.</p>
+      <a href="buffet.html" class="service-link">View Buffet →</a>
+    </div>
+    <div class="service-card">
+      <div class="service-icon">🎪</div>
+      <h3>Outdoor Catering</h3>
+      <p>We bring the kitchen to you. Marriages, receptions, birthdays, kitty parties — our team handles every detail.</p>
+      <a href="catering.html" class="service-link">Explore Catering →</a>
+    </div>
+    <div class="service-card">
+      <div class="service-icon">📦</div>
+      <h3>Meal Boxes</h3>
+      <p>Freshly packed meal boxes for corporate events, office lunches, or bulk orders. Custom menu options available.</p>
+      <a href="catering.html" class="service-link">Order Meal Boxes →</a>
+    </div>
+    <div class="service-card">
+      <div class="service-icon">💒</div>
+      <h3>Marriage Functions</h3>
+      <p>Make your wedding feast unforgettable. Premium vegetarian spreads with dedicated event management support.</p>
+      <a href="catering.html" class="service-link">Plan Your Event →</a>
+    </div>
+    <div class="service-card">
+      <div class="service-icon">🎂</div>
+      <h3>Birthday Parties</h3>
+      <p>Celebrate every birthday with great food. We customise menus and can set up at your preferred venue.</p>
+      <a href="catering.html" class="service-link">Plan Birthday →</a>
+    </div>
+    <div class="service-card">
+      <div class="service-icon">🌿</div>
+      <h3>Jain Menu</h3>
+      <p>Dedicated Jain food preparation ensuring no root vegetables, no cross-contamination. Available for all occasions.</p>
+      <a href="menu.html" class="service-link">View Jain Menu →</a>
+    </div>
+  </div>
+</section>
+
+<!-- MENU PREVIEW -->
+<section class="section" style="padding-top:0;">
+  <div class="reveal">
+    <p class="section-label">Our Menu</p>
+    <h2 class="section-title">Something for Everyone</h2>
+    <div class="divider"></div>
+  </div>
+  <div class="menu-preview reveal">
+    <a href="menu.html#vegetable" class="menu-cat"><div class="menu-cat-emoji">🥘</div><h4>Vegetable</h4><p>20+ dishes</p></a>
+    <a href="menu.html#paneer" class="menu-cat"><div class="menu-cat-emoji">🧀</div><h4>Paneer</h4><p>15+ options</p></a>
+    <a href="menu.html#biryani" class="menu-cat"><div class="menu-cat-emoji">🍚</div><h4>Biryani & Rice</h4><p>10+ varieties</p></a>
+    <a href="menu.html#chinese" class="menu-cat"><div class="menu-cat-emoji">🥢</div><h4>Chinese</h4><p>Noodles, gravies</p></a>
+    <a href="menu.html#tandoor" class="menu-cat"><div class="menu-cat-emoji">🔥</div><h4>Tandoori</h4><p>Live section</p></a>
+    <a href="menu.html#soup" class="menu-cat"><div class="menu-cat-emoji">🍲</div><h4>Soup</h4><p>Veg & Chinese</p></a>
+    <a href="menu.html#sweet" class="menu-cat"><div class="menu-cat-emoji">🍮</div><h4>Sweets</h4><p>Gulab Jamun & more</p></a>
+    <a href="menu.html#raita" class="menu-cat"><div class="menu-cat-emoji">🥛</div><h4>Raita & Breads</h4><p>Naan, Kulcha, Roti</p></a>
+  </div>
+</section>
+
+<!-- HIGHLIGHT STRIP -->
+<div class="section" style="padding-top:0;">
+  <div class="highlight-strip reveal">
+    <div>
+      <h2>Unlimited Buffet — <span>₹379* per person</span></h2>
+      <p style="color:var(--muted);margin-top:0.4rem;font-size:0.88rem;">51+ dishes · Jain options · Dining hall · All-you-can-eat</p>
+    </div>
+    <a href="buffet.html" class="btn btn-primary">See Buffet Details</a>
+  </div>
+</div>
+
+<!-- TESTIMONIALS -->
+<section class="section" style="padding-top:0;">
+  <div class="reveal">
+    <p class="section-label">Guest Reviews</p>
+    <h2 class="section-title">What Our Guests Say</h2>
+    <div class="divider"></div>
+  </div>
+  <div class="testimonials reveal">
+    <div class="testimonial">
+      <div class="stars">★★★★★</div>
+      <p>"The buffet spread at Pötli is extraordinary. So many options and everything tasted authentic. The Jain section was very well maintained too!"</p>
+      <div class="reviewer">Priya M.</div>
+      <div class="reviewer-role">Pune · Family Dinner</div>
+    </div>
+    <div class="testimonial">
+      <div class="stars">★★★★★</div>
+      <p>"We booked SB Catering for our daughter's wedding. The team was professional, the food was outstanding and guests couldn't stop complimenting it."</p>
+      <div class="reviewer">Ramesh & Sunita J.</div>
+      <div class="reviewer-role">Mohammadwadi · Wedding</div>
+    </div>
+    <div class="testimonial">
+      <div class="stars">★★★★☆</div>
+      <p>"Best value buffet in Pune at ₹379. The paneer dishes are a highlight. Loved the ambiance and the service was warm and attentive."</p>
+      <div class="reviewer">Ankit S.</div>
+      <div class="reviewer-role">Hadapsar · Office Lunch</div>
+    </div>
+  </div>
+</section>
+
+<!-- GALLERY / AMBIENCE -->
+<section class="section" style="padding-top:0;">
+  <div class="reveal">
+    <p class="section-label">Our Space</p>
+    <h2 class="section-title">Dine in Style</h2>
+    <div class="divider"></div>
+    <p class="section-sub">A beautifully designed dining hall inside Majestique Memories, Mohammadwadi — perfect for every occasion.</p>
+  </div>
+  <div class="gallery-grid reveal">
+    <div class="gallery-item" style="grid-column:span 2; font-size:4rem; background:linear-gradient(135deg,rgba(212,160,23,0.12),rgba(212,160,23,0.04));">
+      🍽️
+      <div class="gallery-label">Main Dining Hall – Pötli</div>
+    </div>
+    <div class="gallery-item" style="font-size:3rem;">🥘<div class="gallery-label">Fresh Buffet Spread</div></div>
+    <div class="gallery-item" style="font-size:3rem;">🧀<div class="gallery-label">Paneer Specialities</div></div>
+    <div class="gallery-item" style="font-size:3rem;">🍚<div class="gallery-label">Biryani & Rice</div></div>
+    <div class="gallery-item" style="font-size:3rem;">🍮<div class="gallery-label">Desserts & Sweets</div></div>
+    <div class="gallery-item" style="font-size:3rem;">🟢<div class="gallery-label">Jain Food Section</div></div>
+    <div class="gallery-item" style="font-size:3rem;">🎪<div class="gallery-label">Outdoor Catering Setup</div></div>
+  </div>
+  <p style="text-align:center;font-size:0.78rem;color:var(--muted);margin-top:1rem;">
+    📸 Add your own restaurant photos here — replace emoji tiles with &lt;img&gt; tags for real images.
+  </p>
+</section>
+
+<!-- CTA -->
+<section class="section" style="padding-top:0;text-align:center;">
+  <div class="reveal" style="max-width:520px;margin:0 auto;">
+    <p class="section-label">Ready to Eat?</p>
+    <h2 class="section-title">Reserve Your Table Today</h2>
+    <div class="divider" style="margin:1rem auto;"></div>
+    <p class="section-sub" style="margin:0 auto 2rem;">Walk-ins welcome, but a reservation guarantees your spot especially on weekends.</p>
+    <div class="btn-group">
+      <a href="book.html" class="btn btn-primary">Book a Table</a>
+      <a href="contact.html" class="btn btn-outline">Get in Touch</a>
+    </div>
+  </div>
+</section>
+
+<div id="footer-placeholder"></div>
+
+<script src="js/layout.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

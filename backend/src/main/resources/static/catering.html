@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Vegetarian Catering Pune – SB Catering Solution | ₹249/Plate</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <style>
+    .occasion-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1.2rem;
+      margin-top: 2.5rem;
+    }
+    .occasion-card {
+      background: var(--dark2);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 2rem;
+      text-align: center;
+      transition: all 0.2s;
+      cursor: pointer;
+    }
+    .occasion-card:hover { border-color: var(--gold); transform: translateY(-4px); }
+    .occasion-card.selected { border-color: var(--gold); background: rgba(212,160,23,0.08); }
+    .occasion-card .oc-icon { font-size: 2.2rem; margin-bottom: 0.8rem; }
+    .occasion-card h3 { font-size: 1rem; font-weight: 600; margin-bottom: 0.4rem; }
+    .occasion-card p { font-size: 0.8rem; color: var(--muted); }
+
+    .catering-price-box {
+      background: linear-gradient(135deg, rgba(212,160,23,0.15), rgba(212,160,23,0.05));
+      border: 1px solid var(--gold);
+      border-radius: 12px;
+      padding: 2rem;
+      text-align: center;
+      margin: 2.5rem 0;
+    }
+    .catering-price-box .price-label { font-size: 0.75rem; letter-spacing: 3px; text-transform: uppercase; color: var(--gold); margin-bottom: 0.5rem; }
+    .catering-price-box .big-num {
+      font-family: 'Playfair Display', serif;
+      font-size: 3.5rem;
+      font-weight: 700;
+      color: var(--white);
+    }
+    .catering-price-box .note { font-size: 0.82rem; color: var(--muted); margin-top: 0.4rem; }
+
+    .process-steps {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 1px;
+      background: var(--border);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      overflow: hidden;
+      margin-top: 2.5rem;
+    }
+    .step {
+      background: var(--dark2);
+      padding: 1.8rem;
+      text-align: center;
+    }
+    .step-num {
+      font-family: 'Playfair Display', serif;
+      font-size: 2rem;
+      color: var(--gold);
+      font-weight: 700;
+      margin-bottom: 0.5rem;
+    }
+    .step h4 { font-size: 0.88rem; font-weight: 600; margin-bottom: 0.4rem; }
+    .step p { font-size: 0.78rem; color: var(--muted); }
+
+    .enquiry-form {
+      background: var(--dark2);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 2.5rem;
+    }
+    .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
+  </style>
+  <!-- Open Graph -->
+  <meta property="og:type"        content="website" />
+  <meta property="og:site_name"   content="Pötli – Full of Foods" />
+  <meta property="og:title"       content="Vegetarian Catering Pune – SB Catering Solution | ₹249/Plate" />
+  <meta property="og:description" content="Professional vegetarian catering in Pune from ₹249/plate. Marriages, receptions, birthdays, kitty parties. SB Catering Solution by Pötli." />
+  <meta property="og:url"         content="https://yourdomain.com/catering.html" />
+  <meta property="og:image"       content="https://yourdomain.com/og-image.jpg" />
+  <meta property="og:locale"      content="en_IN" />
+  <!-- Twitter Card -->
+  <meta name="twitter:card"        content="summary_large_image" />
+  <meta name="twitter:title"       content="Vegetarian Catering Pune – SB Catering Solution | ₹249/Plate" />
+  <meta name="twitter:description" content="Professional vegetarian catering in Pune from ₹249/plate. Marriages, receptions, birthdays, kitty parties. SB Catering Solution by Pötli." />
+  <meta name="twitter:image"       content="https://yourdomain.com/og-image.jpg" />
+  <!-- Canonical -->
+  <link rel="canonical" href="https://yourdomain.com/catering.html" />
+  <!-- Schema.org: Restaurant -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Restaurant",
+    "name": "Pötli – Full of Foods",
+    "description": "Premium 100% vegetarian restaurant with unlimited buffet and outdoor catering. Jain food available.",
+    "url": "https://yourdomain.com",
+    "telephone": ["+919158032002", "+919158042002"],
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Majestique Memories, Tarawade Vasti",
+      "addressLocality": "Mohammadwadi",
+      "addressRegion": "Pune",
+      "postalCode": "411060",
+      "addressCountry": "IN"
+    },
+    "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": 18.4728,
+      "longitude": 73.9269
+    },
+    "servesCuisine": ["Indian Vegetarian", "Chinese", "Jain"],
+    "priceRange": "₹₹",
+    "hasMenu": "https://yourdomain.com/menu.html",
+    "openingHours": "Mo-Su 11:00-23:00",
+    "image": "https://yourdomain.com/og-image.jpg",
+    "sameAs": []
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+  {
+    "@type": "ListItem",
+    "position": 1,
+    "name": "Home",
+    "item": "https://yourdomain.com/"
+  },
+  {
+    "@type": "ListItem",
+    "position": 2,
+    "name": "Home",
+    "item": "https://yourdomain.com/index.html"
+  },
+  {
+    "@type": "ListItem",
+    "position": 3,
+    "name": "Catering",
+    "item": "https://yourdomain.com/catering.html"
+  }
+]
+  }
+  </script>
+</head>
+<body>
+<div id="nav-placeholder"></div>
+
+<div class="page-hero">
+  <nav class="breadcrumb" aria-label="Breadcrumb">
+    <a href="index.html">Home</a>
+    <span class="sep" aria-hidden="true">›</span>
+    <span class="current">Catering</span>
+  </nav>
+  <p class="section-label">SB Catering Solution · Pötli</p>
+  <h1 class="section-title">We Cater Your Every Celebration</h1>
+  <div class="divider"></div>
+  <p class="section-sub">Experiencing quality services. Premium vegetarian catering for marriages, receptions, birthdays, kitty parties and more. Starting at ₹249/plate.</p>
+</div>
+
+<section class="section">
+  <div class="catering-price-box reveal">
+    <div class="price-label">Starting From</div>
+    <div class="big-num">₹249<span style="font-size:1.2rem;color:var(--muted);">/plate</span></div>
+    <div class="note">Custom menus · Professional staff · Setup & cleanup included · Pune & surrounding areas</div>
+  </div>
+
+  <div class="reveal">
+    <p class="section-label">Occasions We Serve</p>
+    <h2 class="section-title">Pick Your Celebration</h2>
+    <div class="divider"></div>
+  </div>
+  <div class="occasion-grid reveal">
+    <div class="occasion-card" onclick="selectOccasion(this, 'Marriage Function')">
+      <div class="oc-icon">💒</div>
+      <h3>Marriage Function</h3>
+      <p>Grand wedding feasts with a full spread of vegetarian delicacies for all guests.</p>
+    </div>
+    <div class="occasion-card" onclick="selectOccasion(this, 'Reception Function')">
+      <div class="oc-icon">🥂</div>
+      <h3>Reception Function</h3>
+      <p>Post-wedding reception catering with elegant presentation and premium service.</p>
+    </div>
+    <div class="occasion-card" onclick="selectOccasion(this, 'Birthday Party')">
+      <div class="oc-icon">🎂</div>
+      <h3>Birthday Parties</h3>
+      <p>Make every birthday memorable with customised menus at your preferred venue.</p>
+    </div>
+    <div class="occasion-card" onclick="selectOccasion(this, 'Marriage Anniversary')">
+      <div class="oc-icon">💑</div>
+      <h3>Marriage Anniversary</h3>
+      <p>Celebrate your love story with an intimate or grand catered dinner experience.</p>
+    </div>
+    <div class="occasion-card" onclick="selectOccasion(this, 'Kitty Party')">
+      <div class="oc-icon">👩‍👩‍👧</div>
+      <h3>Kitty Parties</h3>
+      <p>Curated menus for kitty parties with variety, freshness and elegant setup.</p>
+    </div>
+    <div class="occasion-card" onclick="selectOccasion(this, 'Opening Ceremony')">
+      <div class="oc-icon">🎊</div>
+      <h3>Opening Ceremony</h3>
+      <p>Launch your business or new venture with a catered opening celebration.</p>
+    </div>
+  </div>
+</section>
+
+<section class="section" style="padding-top:0;">
+  <div class="reveal">
+    <p class="section-label">How It Works</p>
+    <h2 class="section-title">Simple, Hassle-Free Booking</h2>
+    <div class="divider"></div>
+  </div>
+  <div class="process-steps reveal">
+    <div class="step"><div class="step-num">01</div><h4>Enquire</h4><p>Fill the form or call us with your event details and guest count.</p></div>
+    <div class="step"><div class="step-num">02</div><h4>Menu Meeting</h4><p>Visit us or we come to you — we help you select the perfect menu.</p></div>
+    <div class="step"><div class="step-num">03</div><h4>Confirm & Advance</h4><p>Lock your date with a small advance. Everything else is on us.</p></div>
+    <div class="step"><div class="step-num">04</div><h4>We Deliver</h4><p>Our team arrives early, sets up, serves with care and cleans up after.</p></div>
+  </div>
+</section>
+
+<section class="section" style="padding-top:0;">
+  <div class="reveal">
+    <p class="section-label">Get a Quote</p>
+    <h2 class="section-title">Enquire for Your Event</h2>
+    <div class="divider"></div>
+    <p class="section-sub" style="margin-bottom:2.5rem;">Tell us about your event and we'll get back to you within a few hours with a customised quote.</p>
+  </div>
+  <div class="enquiry-form reveal">
+    <div class="form-row">
+      <div class="form-group"><label>Your Name</label><input type="text" id="ct-name" placeholder="Full name" /></div>
+      <div class="form-group"><label>Phone Number</label><input type="tel" id="ct-phone" placeholder="10-digit mobile" /></div>
+    </div>
+    <div class="form-row">
+      <div class="form-group">
+        <label>Occasion Type</label>
+        <select id="ct-occasion">
+          <option value="">Select occasion</option>
+          <option>Marriage Function</option>
+          <option>Reception Function</option>
+          <option>Birthday Party</option>
+          <option>Marriage Anniversary</option>
+          <option>Kitty Party</option>
+          <option>Opening Ceremony</option>
+          <option>Corporate Event</option>
+          <option>Other</option>
+        </select>
+      </div>
+      <div class="form-group">
+        <label>Expected Guest Count</label>
+        <select id="ct-guests">
+          <option>Under 50</option>
+          <option>50 – 100</option>
+          <option>100 – 200</option>
+          <option>200 – 500</option>
+          <option>500+</option>
+        </select>
+      </div>
+    </div>
+    <div class="form-row">
+      <div class="form-group"><label>Event Date</label><input type="date" id="ct-date" /></div>
+      <div class="form-group">
+        <label>Jain Food Required?</label>
+        <select id="ct-jain">
+          <option value="no">No</option>
+          <option value="yes">Yes</option>
+          <option value="partial">Partially</option>
+        </select>
+      </div>
+    </div>
+    <div class="form-group">
+      <label>Event Venue / Location</label>
+      <input type="text" id="ct-venue" placeholder="Your venue address or area in Pune" />
+    </div>
+    <div class="form-group">
+      <label>Additional Requirements</label>
+      <textarea id="ct-notes" placeholder="Any specific menu preferences, dietary needs, setup requirements..."></textarea>
+    </div>
+    <button class="btn btn-primary" style="width:100%;justify-content:center;gap:0.5rem;" onclick="submitEnquiry()"><span>📲</span> Send Enquiry via WhatsApp</button>
+    <p style="text-align:center;font-size:0.78rem;color:var(--muted);margin-top:1rem;">Or call directly: <strong style="color:var(--gold);">91588 22002 | 99219 98586 | 87933 76889</strong></p>
+  </div>
+</section>
+
+<div id="footer-placeholder"></div>
+<script src="js/api.js"></script>
+<script src="js/layout.js"></script>
+<script src="js/main.js"></script>
+<script>
+  let selectedOccasion = '';
+
+  function selectOccasion(el, name) {
+    document.querySelectorAll('.occasion-card').forEach(c => c.classList.remove('selected'));
+    el.classList.add('selected');
+    selectedOccasion = name;
+    document.getElementById('ct-occasion').value = name;
+  }
+
+  const dateInput = document.getElementById('ct-date');
+  if (dateInput) dateInput.min = new Date().toISOString().split('T')[0];
+
+  async function submitEnquiry() {
+    const name     = document.getElementById('ct-name').value.trim();
+    const phone    = document.getElementById('ct-phone').value.trim();
+    const occasion = document.getElementById('ct-occasion').value;
+    const date     = document.getElementById('ct-date').value;
+    const guests   = document.getElementById('ct-guests').value;
+    const venue    = document.getElementById('ct-venue').value.trim();
+    const jainRaw  = document.getElementById('ct-jain').value;
+    const notes    = document.getElementById('ct-notes').value.trim();
+
+    if (!name)     { fieldError('ct-name',     'Please enter your name.'); return; }
+    if (!validatePhone(phone)) { fieldError('ct-phone', 'Enter a valid 10-digit mobile number.'); return; }
+    if (!occasion) { fieldError('ct-occasion', 'Please select an occasion.'); return; }
+    if (!validateDate(date))   { fieldError('ct-date',  'Please select a future date.'); return; }
+
+    const localRef = 'CAT-' + Date.now().toString().slice(-6);
+    const waMsg    = buildCateringMessage({ name, phone, date, occasion, guests, venue, jain: jainRaw, notes, ref: localRef });
+    sendWhatsApp(WA_CATERING, waMsg);
+
+    try {
+      const result = await submitCateringToAPI({
+        name, phone, date,
+        occasionType:   OCCASION_MAP[occasion]    || 'OTHER',
+        guestRange:     GUEST_RANGE_MAP[guests]   || 'UNDER_50',
+        venue,
+        jainPreference: JAIN_MAP_CATERING[jainRaw] || 'NOT_REQUIRED',
+        notes,
+      });
+      const ref = result.data?.referenceNumber || localRef;
+      showToast('✅ Enquiry saved! Ref: ' + ref + ' — WhatsApp sent. We'll call you within 2 hours.', 7000);
+    } catch {
+      showToast('📲 Enquiry sent via WhatsApp! Ref: ' + localRef + ' — We'll call you within 2 hours.', 7000);
+    }
+
+    ['ct-name','ct-phone','ct-date','ct-venue','ct-notes'].forEach(id => document.getElementById(id).value = '');
+    document.getElementById('ct-occasion').value = '';
+    document.querySelectorAll('.occasion-card').forEach(c => c.classList.remove('selected'));
+  }
+</script>
+</body>
+</html>

@@ -1,0 +1,413 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Menu – Pötli Full of Foods | Vegetarian Restaurant Pune</title>
+  <meta name="description" content="Full vegetarian menu at Pötli Pune. Curries, paneer dishes, biryani, Chinese, tandoori, soups, sweets and more. Jain food available." />
+  <!-- Open Graph -->
+  <meta property="og:type"        content="website" />
+  <meta property="og:site_name"   content="Pötli – Full of Foods" />
+  <meta property="og:title"       content="Menu – Pötli Full of Foods | Vegetarian Restaurant Pune" />
+  <meta property="og:description" content="Full vegetarian menu at Pötli Pune. Curries, paneer dishes, biryani, Chinese, tandoori, soups, sweets and more. Jain food available." />
+  <meta property="og:url"         content="https://yourdomain.com/menu.html" />
+  <meta property="og:image"       content="https://yourdomain.com/og-image.jpg" />
+  <meta property="og:locale"      content="en_IN" />
+  <!-- Twitter Card -->
+  <meta name="twitter:card"        content="summary_large_image" />
+  <meta name="twitter:title"       content="Menu – Pötli Full of Foods | Vegetarian Restaurant Pune" />
+  <meta name="twitter:description" content="Full vegetarian menu at Pötli Pune. Curries, paneer dishes, biryani, Chinese, tandoori, soups, sweets and more. Jain food available." />
+  <meta name="twitter:image"       content="https://yourdomain.com/og-image.jpg" />
+  <!-- Canonical -->
+  <link rel="canonical" href="https://yourdomain.com/menu.html" />
+  <!-- Schema.org: Restaurant -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Restaurant",
+    "name": "Pötli – Full of Foods",
+    "description": "Premium 100% vegetarian restaurant with unlimited buffet and outdoor catering. Jain food available.",
+    "url": "https://yourdomain.com",
+    "telephone": ["+919158032002", "+919158042002"],
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Majestique Memories, Tarawade Vasti",
+      "addressLocality": "Mohammadwadi",
+      "addressRegion": "Pune",
+      "postalCode": "411060",
+      "addressCountry": "IN"
+    },
+    "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": 18.4728,
+      "longitude": 73.9269
+    },
+    "servesCuisine": ["Indian Vegetarian", "Chinese", "Jain"],
+    "priceRange": "₹₹",
+    "hasMenu": "https://yourdomain.com/menu.html",
+    "openingHours": "Mo-Su 11:00-23:00",
+    "image": "https://yourdomain.com/og-image.jpg",
+    "sameAs": []
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+  {
+    "@type": "ListItem",
+    "position": 1,
+    "name": "Home",
+    "item": "https://yourdomain.com/"
+  },
+  {
+    "@type": "ListItem",
+    "position": 2,
+    "name": "Home",
+    "item": "https://yourdomain.com/index.html"
+  },
+  {
+    "@type": "ListItem",
+    "position": 3,
+    "name": "Menu",
+    "item": "https://yourdomain.com/menu.html"
+  }
+]
+  }
+  </script>
+  <link rel="stylesheet" href="css/style.css" />
+  <style>
+    .menu-controls {
+      display: flex;
+      gap: 0.6rem;
+      flex-wrap: wrap;
+      margin: 2rem 0 2.5rem;
+    }
+    .filter-btn {
+      background: var(--dark2);
+      border: 1px solid var(--border);
+      color: var(--muted);
+      padding: 0.5rem 1.1rem;
+      border-radius: 999px;
+      font-size: 0.8rem;
+      font-weight: 500;
+      cursor: pointer;
+      transition: all 0.2s;
+      font-family: 'Inter', sans-serif;
+    }
+    .filter-btn:hover, .filter-btn.active {
+      background: var(--gold);
+      border-color: var(--gold);
+      color: var(--black);
+    }
+    .menu-section { margin-bottom: 3rem; }
+    .menu-section-title {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.4rem;
+      color: var(--gold);
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 0.7rem;
+      margin-bottom: 1.5rem;
+      display: flex;
+      align-items: center;
+      gap: 0.6rem;
+    }
+    .menu-items-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+      gap: 0.8rem;
+    }
+    .menu-item {
+      background: var(--dark2);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 1rem 1.2rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      transition: border-color 0.2s;
+    }
+    .menu-item:hover { border-color: rgba(212,160,23,0.4); }
+    .menu-item-name { font-size: 0.9rem; font-weight: 500; }
+    .menu-item-price {
+      font-family: 'Playfair Display', serif;
+      color: var(--gold);
+      font-size: 0.95rem;
+      white-space: nowrap;
+      font-weight: 600;
+    }
+    .menu-item-price.range {
+      font-size: 0.78rem;
+      color: var(--muted);
+    }
+    .jain-note {
+      background: rgba(212,160,23,0.08);
+      border: 1px solid rgba(212,160,23,0.3);
+      border-radius: 10px;
+      padding: 1rem 1.5rem;
+      margin-bottom: 2rem;
+      font-size: 0.88rem;
+      color: var(--gold-light);
+      display: flex;
+      align-items: center;
+      gap: 0.6rem;
+    }
+  </style>
+</head>
+<body>
+<div id="nav-placeholder"></div>
+
+<div class="page-hero">
+  <nav class="breadcrumb" aria-label="Breadcrumb">
+    <a href="index.html">Home</a>
+    <span class="sep" aria-hidden="true">›</span>
+    <span class="current">Menu</span>
+  </nav>
+  <p class="section-label">Pötli Menu</p>
+  <h1 class="section-title">Full of Flavours</h1>
+  <div class="divider"></div>
+  <p class="section-sub">100% pure vegetarian. Jain food available on request. Prices shown per half kg / per kg where applicable.</p>
+</div>
+
+<section class="section">
+  <div class="menu-search-wrap">
+    <span class="menu-search-icon" aria-hidden="true">🔍</span>
+    <input type="search" class="menu-search" id="menuSearch" placeholder="Search dishes e.g. Paneer, Biryani, Dal..." aria-label="Search menu items" oninput="filterMenu(this.value)" />
+  </div>
+  <div class="no-results" id="noResults">No dishes found. Try a different search term.</div>
+  <div class="jain-note">
+    🟢 <strong>Jain Food Available</strong> — Please mention Jain preference when ordering or booking. We maintain separate preparation.
+  </div>
+
+  <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:1rem;margin-bottom:0.8rem;">
+    <p style="font-size:0.8rem;color:var(--muted);">Showing all <span id="itemCount">0</span> items</p>
+    <button class="btn btn-outline" onclick="window.print()" style="font-size:0.78rem;padding:0.4rem 1rem;">🖨️ Print Menu</button>
+  </div>
+  <div class="menu-controls">
+    <button class="filter-btn active" data-filter="all">All Items</button>
+    <button class="filter-btn" data-filter="vegetable">Vegetables</button>
+    <button class="filter-btn" data-filter="paneer">Paneer</button>
+    <button class="filter-btn" data-filter="biryani">Biryani & Rice</button>
+    <button class="filter-btn" data-filter="chinese">Chinese</button>
+    <button class="filter-btn" data-filter="tandoor">Tandoori</button>
+    <button class="filter-btn" data-filter="soup">Soups</button>
+    <button class="filter-btn" data-filter="sweet">Sweets & Raita</button>
+  </div>
+
+  <!-- VEGETABLE -->
+  <div class="menu-section reveal" id="vegetable" data-cat="vegetable">
+    <div class="menu-section-title">🥘 Vegetable</div>
+    <div class="menu-items-grid">
+      <div class="menu-item"><span class="menu-item-name">Aloo Matar</span><span class="menu-item-price range">190 / 360</span></div>
+      <div class="menu-item"><span class="menu-item-name">Aloo Gobi Masala</span><span class="menu-item-price range">190 / 360</span></div>
+      <div class="menu-item"><span class="menu-item-name">Aloo Palak</span><span class="menu-item-price range">190 / 360</span></div>
+      <div class="menu-item"><span class="menu-item-name">Gobi Masala</span><span class="menu-item-price range">190 / 360</span></div>
+      <div class="menu-item"><span class="menu-item-name">Chana Masala</span><span class="menu-item-price range">190 / 360</span></div>
+      <div class="menu-item"><span class="menu-item-name">Green Peas Masala</span><span class="menu-item-price range">190 / 360</span></div>
+      <div class="menu-item"><span class="menu-item-name">Mix Veg</span><span class="menu-item-price range">190 / 360</span></div>
+      <div class="menu-item"><span class="menu-item-name">Dal Fry</span><span class="menu-item-price range">190 / 360</span></div>
+      <div class="menu-item"><span class="menu-item-name">Dal Tadka</span><span class="menu-item-price range">190 / 360</span></div>
+      <div class="menu-item"><span class="menu-item-name">Veg Kolhapuri</span><span class="menu-item-price range">200 / 380</span></div>
+      <div class="menu-item"><span class="menu-item-name">Veg Makhani</span><span class="menu-item-price range">200 / 380</span></div>
+      <div class="menu-item"><span class="menu-item-name">Veg Hariyali</span><span class="menu-item-price range">200 / 380</span></div>
+      <div class="menu-item"><span class="menu-item-name">Veg Bhuna</span><span class="menu-item-price range">200 / 380</span></div>
+      <div class="menu-item"><span class="menu-item-name">Veg Jaifrezi</span><span class="menu-item-price range">200 / 380</span></div>
+      <div class="menu-item"><span class="menu-item-name">Veg Kadai</span><span class="menu-item-price range">200 / 380</span></div>
+      <div class="menu-item"><span class="menu-item-name">Veg Hyderabadi</span><span class="menu-item-price range">200 / 380</span></div>
+      <div class="menu-item"><span class="menu-item-name">Veg Patiala</span><span class="menu-item-price range">210 / 390</span></div>
+      <div class="menu-item"><span class="menu-item-name">Veg Maratha</span><span class="menu-item-price range">210 / 390</span></div>
+      <div class="menu-item"><span class="menu-item-name">Veg Banjara</span><span class="menu-item-price range">210 / 390</span></div>
+      <div class="menu-item"><span class="menu-item-name">Veg Mumtaz</span><span class="menu-item-price range">210 / 390</span></div>
+      <div class="menu-item"><span class="menu-item-name">Veg Adraki</span><span class="menu-item-price range">210 / 390</span></div>
+      <div class="menu-item"><span class="menu-item-name">Veg Chingari</span><span class="menu-item-price range">210 / 390</span></div>
+      <div class="menu-item"><span class="menu-item-name">Veg Kofta</span><span class="menu-item-price range">210 / 390</span></div>
+      <div class="menu-item"><span class="menu-item-name">Bhindi Fry</span><span class="menu-item-price range">210 / 390</span></div>
+      <div class="menu-item"><span class="menu-item-name">Bhindi Tawa</span><span class="menu-item-price range">210 / 390</span></div>
+      <div class="menu-item"><span class="menu-item-name">Lasonni Tilak</span><span class="menu-item-price range">210 / 390</span></div>
+    </div>
+  </div>
+
+  <!-- PANEER -->
+  <div class="menu-section reveal" id="paneer" data-cat="paneer">
+    <div class="menu-section-title">🧀 Paneer</div>
+    <div class="menu-items-grid">
+      <div class="menu-item"><span class="menu-item-name">Paneer Butter Masala</span><span class="menu-item-price range">210 / 390</span></div>
+      <div class="menu-item"><span class="menu-item-name">Paneer Kadal</span><span class="menu-item-price range">210 / 390</span></div>
+      <div class="menu-item"><span class="menu-item-name">Peas Mushroom Masala</span><span class="menu-item-price range">210 / 390</span></div>
+      <div class="menu-item"><span class="menu-item-name">Mushroom Masala</span><span class="menu-item-price range">210 / 390</span></div>
+      <div class="menu-item"><span class="menu-item-name">Paneer Tikka Masala</span><span class="menu-item-price range">210 / 390</span></div>
+      <div class="menu-item"><span class="menu-item-name">Kaju Masala</span><span class="menu-item-price range">230 / 430</span></div>
+      <div class="menu-item"><span class="menu-item-name">Kaju Paneer Masala</span><span class="menu-item-price range">260 / 490</span></div>
+      <div class="menu-item"><span class="menu-item-name">Kaju Mushroom Masala</span><span class="menu-item-price range">260 / 490</span></div>
+      <div class="menu-item"><span class="menu-item-name">Navratan Korma</span><span class="menu-item-price range">230 / 430</span></div>
+      <div class="menu-item"><span class="menu-item-name">Malai Kofta</span><span class="menu-item-price range">220 / 390</span></div>
+      <div class="menu-item"><span class="menu-item-name">Paneer Musallam</span><span class="menu-item-price range">220 / 390</span></div>
+      <div class="menu-item"><span class="menu-item-name">Paneer Patiyala</span><span class="menu-item-price range">220 / 390</span></div>
+      <div class="menu-item"><span class="menu-item-name">Paneer Mumtaz</span><span class="menu-item-price range">220 / 390</span></div>
+      <div class="menu-item"><span class="menu-item-name">Paneer Lasonni</span><span class="menu-item-price range">220 / 390</span></div>
+      <div class="menu-item"><span class="menu-item-name">Paneer Rajwadi</span><span class="menu-item-price range">220 / 390</span></div>
+      <div class="menu-item"><span class="menu-item-name">Paneer Lahori</span><span class="menu-item-price range">220 / 390</span></div>
+      <div class="menu-item"><span class="menu-item-name">Paneer Banjara</span><span class="menu-item-price range">220 / 390</span></div>
+      <div class="menu-item"><span class="menu-item-name">Shahi Paneer</span><span class="menu-item-price range">220 / 390</span></div>
+      <div class="menu-item"><span class="menu-item-name">Paneer Pasanda</span><span class="menu-item-price range">220 / 390</span></div>
+      <div class="menu-item"><span class="menu-item-name">Paneer Angara</span><span class="menu-item-price range">220 / 390</span></div>
+      <div class="menu-item"><span class="menu-item-name">Palak Paneer</span><span class="menu-item-price range">210 / 390</span></div>
+      <div class="menu-item"><span class="menu-item-name">Mutter Paneer</span><span class="menu-item-price range">210 / 390</span></div>
+      <div class="menu-item"><span class="menu-item-name">Methi Malai Mutter</span><span class="menu-item-price range">210 / 390</span></div>
+      <div class="menu-item"><span class="menu-item-name">Methi Paneer</span><span class="menu-item-price range">210 / 390</span></div>
+      <div class="menu-item"><span class="menu-item-name">Diwani Handi</span><span class="menu-item-price range">210 / 390</span></div>
+      <div class="menu-item"><span class="menu-item-name">Paneer Korma</span><span class="menu-item-price range">210 / 390</span></div>
+      <div class="menu-item"><span class="menu-item-name">Paneer Makhani</span><span class="menu-item-price range">210 / 390</span></div>
+    </div>
+  </div>
+
+  <!-- BIRYANI -->
+  <div class="menu-section reveal" id="biryani" data-cat="biryani">
+    <div class="menu-section-title">🍚 Biryani & Rice</div>
+    <div class="menu-items-grid">
+      <div class="menu-item"><span class="menu-item-name">Veg Biryani</span><span class="menu-item-price range">200 / 380</span></div>
+      <div class="menu-item"><span class="menu-item-name">Mushroom Biryani</span><span class="menu-item-price range">200 / 380</span></div>
+      <div class="menu-item"><span class="menu-item-name">Paneer Green Peas Biryani</span><span class="menu-item-price range">210 / 400</span></div>
+      <div class="menu-item"><span class="menu-item-name">Plain Rice</span><span class="menu-item-price range">150 / 280</span></div>
+      <div class="menu-item"><span class="menu-item-name">Jeera Rice</span><span class="menu-item-price range">190 / 360</span></div>
+      <div class="menu-item"><span class="menu-item-name">Dal Khichdi</span><span class="menu-item-price range">190 / 360</span></div>
+      <div class="menu-item"><span class="menu-item-name">Palak Khichdi</span><span class="menu-item-price range">190 / 360</span></div>
+      <div class="menu-item"><span class="menu-item-name">Veg Pulao</span><span class="menu-item-price range">200 / 380</span></div>
+      <div class="menu-item"><span class="menu-item-name">Mushroom Pulao</span><span class="menu-item-price range">200 / 400</span></div>
+      <div class="menu-item"><span class="menu-item-name">Green Peas Pulao</span><span class="menu-item-price range">200 / 380</span></div>
+      <div class="menu-item"><span class="menu-item-name">Paneer Pulao</span><span class="menu-item-price range">200 / 400</span></div>
+      <div class="menu-item"><span class="menu-item-name">Veg Fried Rice</span><span class="menu-item-price range">190 / 360</span></div>
+      <div class="menu-item"><span class="menu-item-name">Mushroom Fried Rice</span><span class="menu-item-price range">210 / 400</span></div>
+      <div class="menu-item"><span class="menu-item-name">Veg Sez. Fried Rice</span><span class="menu-item-price range">210 / 400</span></div>
+    </div>
+  </div>
+
+  <!-- CHINESE -->
+  <div class="menu-section reveal" id="chinese" data-cat="chinese">
+    <div class="menu-section-title">🥢 Chinese Gravies & Noodles</div>
+    <div class="menu-items-grid">
+      <div class="menu-item"><span class="menu-item-name">Veg Manchurian Gravy</span><span class="menu-item-price range">190 / 360</span></div>
+      <div class="menu-item"><span class="menu-item-name">Gobi Manchurian (Gravy)</span><span class="menu-item-price range">190 / 360</span></div>
+      <div class="menu-item"><span class="menu-item-name">Mushroom Manchurian (Gravy)</span><span class="menu-item-price range">190 / 360</span></div>
+      <div class="menu-item"><span class="menu-item-name">Veg Garlic (Gravy)</span><span class="menu-item-price range">190 / 360</span></div>
+      <div class="menu-item"><span class="menu-item-name">Veg American Chopsuey</span><span class="menu-item-price range">200 / 380</span></div>
+      <div class="menu-item"><span class="menu-item-name">Paneer Manchurian (Gravy)</span><span class="menu-item-price range">200 / 380</span></div>
+      <div class="menu-item"><span class="menu-item-name">Paneer Chilly Gravy</span><span class="menu-item-price range">200 / 380</span></div>
+      <div class="menu-item"><span class="menu-item-name">Paneer 65 Gravy</span><span class="menu-item-price range">200 / 380</span></div>
+      <div class="menu-item"><span class="menu-item-name">Veg Sez. Noodle</span><span class="menu-item-price range">210 / —</span></div>
+      <div class="menu-item"><span class="menu-item-name">Veg Hakka Noodle</span><span class="menu-item-price range">190 / —</span></div>
+      <div class="menu-item"><span class="menu-item-name">Mushroom Noodle</span><span class="menu-item-price range">210 / —</span></div>
+    </div>
+  </div>
+
+  <!-- TANDOORI & STARTERS -->
+  <div class="menu-section reveal" id="tandoor" data-cat="tandoor">
+    <div class="menu-section-title">🔥 Tandoori & Veg Starters</div>
+    <div class="menu-items-grid">
+      <div class="menu-item"><span class="menu-item-name">Paneer Tikka</span><span class="menu-item-price range">200 / —</span></div>
+      <div class="menu-item"><span class="menu-item-name">Veg Dragon Roll</span><span class="menu-item-price range">200 / —</span></div>
+      <div class="menu-item"><span class="menu-item-name">Veg Spring Roll</span><span class="menu-item-price range">200 / —</span></div>
+      <div class="menu-item"><span class="menu-item-name">Paneer 65</span><span class="menu-item-price range">220 / —</span></div>
+      <div class="menu-item"><span class="menu-item-name">Paneer Chilly</span><span class="menu-item-price range">220 / —</span></div>
+      <div class="menu-item"><span class="menu-item-name">Paneer Manchurian Dry</span><span class="menu-item-price range">220 / —</span></div>
+      <div class="menu-item"><span class="menu-item-name">Mushroom Manchurian Dry</span><span class="menu-item-price range">200 / —</span></div>
+      <div class="menu-item"><span class="menu-item-name">Mushroom Chilly Dry</span><span class="menu-item-price range">200 / —</span></div>
+      <div class="menu-item"><span class="menu-item-name">Gobi Manchurian Dry</span><span class="menu-item-price range">200 / —</span></div>
+      <div class="menu-item"><span class="menu-item-name">Veg Manchurian Dry</span><span class="menu-item-price range">200 / —</span></div>
+      <div class="menu-item"><span class="menu-item-name">Roti (wheat)</span><span class="menu-item-price">₹30</span></div>
+      <div class="menu-item"><span class="menu-item-name">Butter Roti (wheat)</span><span class="menu-item-price">₹40</span></div>
+      <div class="menu-item"><span class="menu-item-name">Garlic Butter Naan</span><span class="menu-item-price">₹40</span></div>
+      <div class="menu-item"><span class="menu-item-name">Naan</span><span class="menu-item-price">₹40</span></div>
+      <div class="menu-item"><span class="menu-item-name">Butter Kulcha</span><span class="menu-item-price">₹50</span></div>
+      <div class="menu-item"><span class="menu-item-name">Phulka</span><span class="menu-item-price">₹15</span></div>
+    </div>
+  </div>
+
+  <!-- SOUP -->
+  <div class="menu-section reveal" id="soup" data-cat="soup">
+    <div class="menu-section-title">🍲 Soups</div>
+    <div class="menu-items-grid">
+      <div class="menu-item"><span class="menu-item-name">Sweet Corn Veg. Soup</span><span class="menu-item-price">₹120</span></div>
+      <div class="menu-item"><span class="menu-item-name">Hot & Sour Veg. Soup</span><span class="menu-item-price">₹120</span></div>
+      <div class="menu-item"><span class="menu-item-name">Veg. Manchow Soup</span><span class="menu-item-price">₹120</span></div>
+    </div>
+  </div>
+
+  <!-- SWEET & RAITA -->
+  <div class="menu-section reveal" id="sweet" data-cat="sweet">
+    <div class="menu-section-title">🍮 Sweets & Raita</div>
+    <div class="menu-items-grid">
+      <div class="menu-item"><span class="menu-item-name">Gulab Jamun</span><span class="menu-item-price">₹150</span></div>
+      <div class="menu-item"><span class="menu-item-name">Jalebi</span><span class="menu-item-price">₹125</span></div>
+      <div class="menu-item"><span class="menu-item-name">Gajar Halwa</span><span class="menu-item-price">₹150</span></div>
+      <div class="menu-item"><span class="menu-item-name">Curd</span><span class="menu-item-price">₹70</span></div>
+      <div class="menu-item"><span class="menu-item-name">Mixed Raita</span><span class="menu-item-price">₹100</span></div>
+      <div class="menu-item"><span class="menu-item-name">Boondi Raita</span><span class="menu-item-price">₹100</span></div>
+      <div class="menu-item"><span class="menu-item-name">Green Salad</span><span class="menu-item-price">₹50</span></div>
+    </div>
+  </div>
+
+  <div class="reveal" style="margin-top:3rem;text-align:center;">
+    <p style="color:var(--muted);font-size:0.82rem;margin-bottom:1.5rem;">* Prices shown are ½ kg / 1 kg. GST extra. Prices subject to change.</p>
+    <a href="book.html" class="btn btn-primary">Book a Table or Order</a>
+  </div>
+</section>
+
+<div id="footer-placeholder"></div>
+<script src="js/layout.js"></script>
+<script src="js/main.js"></script>
+<script>
+  // Category filter
+  document.querySelectorAll('.filter-btn').forEach(btn => {
+    btn.addEventListener('click', () => {
+      document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      const f = btn.dataset.filter;
+      document.querySelectorAll('.menu-section').forEach(sec => {
+        sec.style.display = (f === 'all' || sec.dataset.cat === f) ? '' : 'none';
+      });
+      updateItemCount();
+      document.getElementById('menuSearch').value = '';
+    });
+  });
+
+  // Search filter
+  function filterMenu(query) {
+    const q = query.toLowerCase().trim();
+    let visibleCount = 0;
+    // Reset category filter to all
+    if (q) {
+      document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+      document.querySelector('[data-filter="all"]').classList.add('active');
+    }
+    document.querySelectorAll('.menu-section').forEach(sec => {
+      let sectionHasMatch = false;
+      sec.querySelectorAll('.menu-item').forEach(item => {
+        const name = item.querySelector('.menu-item-name').textContent.toLowerCase();
+        const match = !q || name.includes(q);
+        item.style.display = match ? '' : 'none';
+        if (match) { sectionHasMatch = true; visibleCount++; }
+      });
+      sec.style.display = (sectionHasMatch || !q) ? '' : 'none';
+      if (!q) {
+        sec.querySelectorAll('.menu-item').forEach(i => i.style.display = '');
+        sectionHasMatch = true;
+      }
+    });
+    if (!q) updateItemCount();
+    else document.getElementById('itemCount').textContent = visibleCount;
+    document.getElementById('noResults').style.display = (!q || visibleCount > 0) ? 'none' : 'block';
+  }
+
+  function updateItemCount() {
+    const visible = document.querySelectorAll('.menu-item:not([style*="display: none"])').length;
+    document.getElementById('itemCount').textContent = visible;
+  }
+
+  // Init count
+  document.addEventListener('DOMContentLoaded', () => setTimeout(updateItemCount, 100));
+</script>
+</body>
+</html>
